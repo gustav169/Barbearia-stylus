@@ -1,0 +1,50 @@
+img{
+    width: 190px;
+}
+
+h2{
+    font-size: 20px;
+    font-family: verdana;
+    color:grey;
+    margin-top: 35px;
+    margin-bottom: 35px;
+}
+div{
+    width: 500px;
+    margin:0 auto;
+    text-align: center;
+    color: gray;
+    font-family: verdana;
+    
+}
+
+h1{
+    border:5px solid gray;
+    font-size: 20px;
+    padding-top: 7px;
+    padding-bottom: 7px;
+}
+h3{
+    border-top: 2px solid gray;
+    border-bottom: 2px solid gray;
+    font-size: 15px;
+padding: 10px;
+}
+p{
+    padding: 10px;
+}
+a{
+    text-decoration: none;
+    color: white;
+    background-color:chartreuse;
+    border-radius: 20px 20px 20px 20px;
+    font-size: 17px;
+    padding: 7px;
+    
+}
+span{
+    color: black;
+}
+.p{
+    margin-bottom: 28px;
+}
